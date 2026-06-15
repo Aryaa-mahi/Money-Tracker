@@ -1,32 +1,13 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>money-tracker</title>
+    <title>Money Tracker</title>
   </head>
-  <body><main>
-    <h1>$400<span>.00</span></h1>
-    <form>
-      <div className = "basic info">
-         <input type = "text" placeholder="+200 new samsung tv " />
-      <input type = "datetime-local" />
-      </div>
-      <div className = "Description">
-         <input type="text" placeholder="description">
-      </div>
-     <button ttype = "submit">Add new transaction</button>
-    </form>
-    <div className = "Transactions">
-      <div className = "transaction">
-        <div className ="left">
-          <div className ="name">New Samsung TV</div>
-          <div className ="description">It was time for new TV</div>
-        </div>
-        <div classNmae ="right"></div>
-      </div>
-    </div>
-    </main>
+  <body>
+    <div id="root"></div>
+
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
