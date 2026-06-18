@@ -13,6 +13,9 @@ h1 {
   text-align: center;
 }
 
+form{
+  margin-top: 20px;
+}
 form input {
   width: 100%;
   padding: 10px;
@@ -30,3 +33,7 @@ button {
   justify-content: space-between;
   margin-top: 20px;
 }
+div.transactions{
+  margin-top: 5px;
+}
+
